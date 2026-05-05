@@ -1,0 +1,30 @@
+body{
+    background: #eceaea;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+}
+
+main{
+    width: 100vh;
+    height: 60vh;
+    background: #f0d5ff;
+    margin-top: 20vh;
+    box-shadow: 0 0 5px #3a3434;
+    border-radius: 40px;
+}
+
+
+table{
+    border-collapse: collapse;
+    width: 90%;
+    float: left;
+    margin-left: 5%;
+    margin-top: 6vh;
+}
+
+td{
+    border: 1px solid #9420a3;
+    padding: 3px;
+}
